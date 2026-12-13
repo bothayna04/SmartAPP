@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">SmartAPP — Real-time Object Recognition</title><desc id="desc">Pastel engineering portfolio banner with a camera and image classification motifs.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8E2EE"/><stop offset=".54" stop-color="#E7DDF7"/><stop offset="1" stop-color="#D9F0E7"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9177A7" stroke-opacity=".09"/></pattern></defs>
+<rect width="1200" height="310" rx="18" fill="url(#bg)"/><rect width="1200" height="310" rx="18" fill="url(#grid)"/>
+<rect x="60" y="48" width="6" height="214" rx="3" fill="#B781A5"/>
+<text x="91" y="84" fill="#795779" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO · COMPUTER VISION</text>
+<text x="88" y="157" fill="#43304F" font-family="Arial,Helvetica,sans-serif" font-size="67" font-weight="700">SmartAPP</text>
+<text x="94" y="199" fill="#5F4E72" font-family="Arial,Helvetica,sans-serif" font-size="25">Real-time object recognition on Android</text>
+<text x="94" y="244" fill="#795779" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="1.5">JAVA  /  ANDROID STUDIO  /  TEACHABLE MACHINE</text>
+<circle cx="1000" cy="156" r="126" fill="none" stroke="#AD90B9" stroke-opacity=".22" stroke-width="2"/><circle cx="1000" cy="156" r="98" fill="none" stroke="#AD90B9" stroke-opacity=".3" stroke-width="2"/>
+<g stroke="#9678A9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="915" y="38" width="155" height="234" rx="25" fill="#F4E9F5"/><rect x="928" y="63" width="129" height="181" rx="15" fill="#E2F0E8"/>
+<path d="M971 51h44M981 259h24" fill="none"/><path d="M943 100v-20h22m67 0h10v20m0 104v20h-22m-77-20v20h22" fill="none" stroke="#9B75AF" stroke-width="4"/>
+<path d="M977 125l17-11 18 11v37l-18 11-17-11z" fill="#E0CBE9"/><path d="M977 125l17 11 18-11m-18 11v37" fill="none"/>
+<rect x="946" y="185" width="93" height="24" rx="8" fill="#F9E3EA"/><path d="M956 197h51m8 0h15" stroke="#B484A7"/>
+<rect x="823" y="104" width="67" height="50" rx="12" fill="#F8E2EA"/><circle cx="856" cy="129" r="12" fill="none"/><path d="M890 129h25" stroke-dasharray="5 6"/>
+<rect x="1094" y="172" width="66" height="49" rx="12" fill="#E4D7F5"/><path d="M1109 194h36m-36 8h22" fill="none"/><path d="M1070 196h24" stroke-dasharray="5 6"/></g>
+<path d="M1130 49v20m-10-10h20M801 212v14m-7-7h14" stroke="#BA8AAD" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
